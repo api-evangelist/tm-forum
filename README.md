@@ -1,4 +1,4 @@
-# TM Forum (tm-forum)
+# TM Forum
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,251 +66,293 @@
 
 TM Forum is a global industry association that helps communications service providers (CSPs) and technology suppliers to digitally transform and thrive in the digital economy. Through collaboration across 850+ member organizations in 180 countries, TM Forum develops the Open API suite — a portfolio of 88+ standardized REST APIs (Apache 2.0 licensed) covering the full telecommunications business support systems (BSS) and operations support systems (OSS) landscape, including product catalog, ordering, customer management, inventory, billing, network resources, and partner management. The Open APIs implement consistent REST/JSON patterns aligned to the TM Forum Information Framework (SID) and enable interoperability across telecom ecosystems.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/tm-forum/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/tm-forum/refs/heads/main/apis.yml)
+**Areas:** Telecommunications · BSS · OSS · Open APIs · Standards · TM Forum
+
+## TM Forum on APIs.io
+
+Everything profiled for TM Forum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tm-forum/](https://apis.io/providers/tm-forum/)** — or go straight to one of the APIs or properties below.
+
+### APIs (38)
+
+- [TM Forum Agreement API](https://apis.io/apis/tm-forum/tm-forum-agreement-api/) — The agreement API from TM Forum — 2 operation(s) for agreement.
+- [TM Forum Agreement Specification API](https://apis.io/apis/tm-forum/tm-forum-agreementspecification-api/) — The agreementSpecification API from TM Forum — 2 operation(s) for agreementspecification.
+- [TM Forum Bill Format API](https://apis.io/apis/tm-forum/tm-forum-billformat-api/) — The billFormat API from TM Forum — 2 operation(s) for billformat.
+- [TM Forum Billing Cycle Specification API](https://apis.io/apis/tm-forum/tm-forum-billingcyclespecification-api/) — The billingCycleSpecification API from TM Forum — 2 operation(s) for billingcyclespecification.
+- [TM Forum Bill Presentation Media API](https://apis.io/apis/tm-forum/tm-forum-billpresentationmedia-api/) — The billPresentationMedia API from TM Forum — 2 operation(s) for billpresentationmedia.
+- [TM Forum Cancel Product Order API](https://apis.io/apis/tm-forum/tm-forum-cancelproductorder-api/) — Operations for CancelProductOrder Resource
+- [TM Forum Cancel Service Order API](https://apis.io/apis/tm-forum/tm-forum-cancelserviceorder-api/) — The cancelServiceOrder API from TM Forum — 2 operation(s) for cancelserviceorder.
+- [TM Forum Category API](https://apis.io/apis/tm-forum/tm-forum-category-api/) — Operations for Category Resource
+- [TM Forum Customer API](https://apis.io/apis/tm-forum/tm-forum-customer-api/) — Operations for Customer Resource
+- [TM Forum events subscription API](https://apis.io/apis/tm-forum/tm-forum-events-subscription-api/) — Endpoints to register and terminate an Event Listener
+- [TM Forum Individual API](https://apis.io/apis/tm-forum/tm-forum-individual-api/) — Operations for Individual Resource
+- [TM Forum notification listener API](https://apis.io/apis/tm-forum/tm-forum-notification-listener-api/) — Notifications for Resource Lifecycle and event notifications
+- [TM Forum notification listeners (client side) API](https://apis.io/apis/tm-forum/tm-forum-notification-listeners-client-side-api/) — The notification listeners (client side) API from TM Forum — 62 operation(s) for notification listeners (client side).
+- [TM Forum Organization API](https://apis.io/apis/tm-forum/tm-forum-organization-api/) — Operations for Organization Resource
+- [TM Forum Party Account API](https://apis.io/apis/tm-forum/tm-forum-partyaccount-api/) — The partyAccount API from TM Forum — 2 operation(s) for partyaccount.
+- [TM Forum Product API](https://apis.io/apis/tm-forum/tm-forum-product-api/) — Operations for Product Resource
+- [TM Forum Product Offering API](https://apis.io/apis/tm-forum/tm-forum-productoffering-api/) — Operations for ProductOffering Resource
+- [TM Forum Product Offering Price API](https://apis.io/apis/tm-forum/tm-forum-productofferingprice-api/) — Operations for ProductOfferingPrice Resource
+- [TM Forum Product Order API](https://apis.io/apis/tm-forum/tm-forum-productorder-api/) — Operations for ProductOrder Resource
+- [TM Forum Quote API](https://apis.io/apis/tm-forum/tm-forum-quote-api/) — The quote API from TM Forum — 2 operation(s) for quote.
+- [TM Forum Resource Candidate API](https://apis.io/apis/tm-forum/tm-forum-resourcecandidate-api/) — The resourceCandidate API from TM Forum — 2 operation(s) for resourcecandidate.
+- [TM Forum Resource Catalog API](https://apis.io/apis/tm-forum/tm-forum-resourcecatalog-api/) — The resourceCatalog API from TM Forum — 2 operation(s) for resourcecatalog.
+- [TM Forum Resource Category API](https://apis.io/apis/tm-forum/tm-forum-resourcecategory-api/) — The resourceCategory API from TM Forum — 2 operation(s) for resourcecategory.
+- [TM Forum Resource Specification API](https://apis.io/apis/tm-forum/tm-forum-resourcespecification-api/) — The resourceSpecification API from TM Forum — 2 operation(s) for resourcespecification.
+- [TM Forum Service Candidate API](https://apis.io/apis/tm-forum/tm-forum-servicecandidate-api/) — The serviceCandidate API from TM Forum — 2 operation(s) for servicecandidate.
+- [TM Forum Settlement Account API](https://apis.io/apis/tm-forum/tm-forum-settlementaccount-api/) — The settlementAccount API from TM Forum — 2 operation(s) for settlementaccount.
+- [TM Forum Trouble Ticket Specification API](https://apis.io/apis/tm-forum/tm-forum-troubleticketspecification-api/) — Operations for TroubleTicketSpecification Resource
+- [TM Forum Billing Account API](https://apis.io/apis/tm-forum/tm-forum-billing-account-api/) — The Billing Account API from TM Forum — 2 operation(s) for billing account.
+- [TM Forum Export Job API](https://apis.io/apis/tm-forum/tm-forum-export-job-api/) — Operations for ExportJob Resource
+- [TM Forum Financial Account API](https://apis.io/apis/tm-forum/tm-forum-financial-account-api/) — The Financial Account API from TM Forum — 2 operation(s) for financial account.
+- [TM Forum Import Job API](https://apis.io/apis/tm-forum/tm-forum-import-job-api/) — Operations for ImportJob Resource
+- [TM Forum Product Catalog API](https://apis.io/apis/tm-forum/tm-forum-product-catalog-api/) — Operations for ProductCatalog Resource
+- [TM Forum Product Specification API](https://apis.io/apis/tm-forum/tm-forum-product-specification-api/) — Operations for ProductSpecification Resource
+- [TM Forum Service Catalog API](https://apis.io/apis/tm-forum/tm-forum-service-catalog-api/) — The Service Catalog API from TM Forum — 2 operation(s) for service catalog.
+- [TM Forum Service Category API](https://apis.io/apis/tm-forum/tm-forum-service-category-api/) — The Service Category API from TM Forum — 2 operation(s) for service category.
+- [TM Forum Service Order API](https://apis.io/apis/tm-forum/tm-forum-service-order-api/) — The Service Order API from TM Forum — 2 operation(s) for service order.
+- [TM Forum Service Specification API](https://apis.io/apis/tm-forum/tm-forum-service-specification-api/) — The Service Specification API from TM Forum — 2 operation(s) for service specification.
+- [TM Forum Trouble Ticket API](https://apis.io/apis/tm-forum/tm-forum-trouble-ticket-api/) — Operations for TroubleTicket Resource
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tm Forum Agentic Access](https://apis.io/agentic-access/tm-forum/tm-forum-agentic-access/)
+
+#### JSON Schema (1037)
+
+The data models the API reads and writes.
+
+- [AccountRef](https://apis.io/schemas/tm-forum/tm-forum-accountref/)
+- [AccountRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-accountref-fvo/)
+- [AccountRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-accountref-mvo/)
+- [Addressable](https://apis.io/schemas/tm-forum/tm-forum-addressable/)
+- [Addressable_FVO](https://apis.io/schemas/tm-forum/tm-forum-addressable-fvo/)
+- [Addressable_MVO](https://apis.io/schemas/tm-forum/tm-forum-addressable-mvo/)
+- [AgreementItemRef](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref/)
+- [AgreementItemRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref-fvo/)
+- [AgreementItemRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref-mvo/)
+- [AgreementRef](https://apis.io/schemas/tm-forum/tm-forum-agreementref/)
+- [AgreementRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-fvo/)
+- [AgreementRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-mvo/)
+- [AllowedProductAction](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction/)
+- [AllowedProductAction_FVO](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction-fvo/)
+- [AllowedProductAction_MVO](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction-mvo/)
+- [AppointmentRef](https://apis.io/schemas/tm-forum/tm-forum-appointmentref/)
+- [AppointmentRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-appointmentref-fvo/)
+- [AppointmentRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-appointmentref-mvo/)
+- [Attachment](https://apis.io/schemas/tm-forum/tm-forum-attachment/)
+- [Attachment_FVO](https://apis.io/schemas/tm-forum/tm-forum-attachment-fvo/)
+- [Attachment_MVO](https://apis.io/schemas/tm-forum/tm-forum-attachment-mvo/)
+- [AttachmentRef](https://apis.io/schemas/tm-forum/tm-forum-attachmentref/)
+- [AttachmentRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-attachmentref-fvo/)
+- [AttachmentRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-attachmentref-mvo/)
+- [AttachmentRefOrValue](https://apis.io/schemas/tm-forum/tm-forum-attachmentreforvalue/)
+- …and 1012 more published on APIs.io
+
+#### JSON Structure (354)
+
+Data models expressed in JSON Structure.
+
+- [Tm Forum Structure](https://apis.io/json-structure/tm-forum/tm-forum-structure/)
+- [Tmf620 Product Catalog Addressable Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-addressable-structure/)
+- [Tmf620 Product Catalog Allowed Product Action Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-allowed-product-action-structure/)
+- [Tmf620 Product Catalog Attachment Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-attachment-structure/)
+- [Tmf620 Product Catalog Boolean Array Characteristic Value Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-boolean-array-characteristic-value-specification-structure/)
+- [Tmf620 Product Catalog Boolean Characteristic Value Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-boolean-characteristic-value-specification-structure/)
+- [Tmf620 Product Catalog Bundled Group Product Offering Option Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-group-product-offering-option-structure/)
+- [Tmf620 Product Catalog Bundled Group Product Offering Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-group-product-offering-structure/)
+- [Tmf620 Product Catalog Bundled Product Offering Option Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-product-offering-option-structure/)
+- [Tmf620 Product Catalog Bundled Product Offering Price Relationship Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-product-offering-price-relationship-structure/)
+- [Tmf620 Product Catalog Bundled Product Offering Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-product-offering-structure/)
+- [Tmf620 Product Catalog Bundled Product Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-bundled-product-specification-structure/)
+- [Tmf620 Product Catalog Catalog Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-catalog-structure/)
+- [Tmf620 Product Catalog Category Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-category-structure/)
+- [Tmf620 Product Catalog Characteristic Relationship Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-characteristic-relationship-structure/)
+- [Tmf620 Product Catalog Characteristic Specification Relationship Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-characteristic-specification-relationship-structure/)
+- [Tmf620 Product Catalog Characteristic Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-characteristic-specification-structure/)
+- [Tmf620 Product Catalog Characteristic Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-characteristic-structure/)
+- [Tmf620 Product Catalog Characteristic Value Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-characteristic-value-specification-structure/)
+- [Tmf620 Product Catalog Duration Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-duration-structure/)
+- [Tmf620 Product Catalog Entity Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-entity-structure/)
+- [Tmf620 Product Catalog Export Job Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-export-job-structure/)
+- [Tmf620 Product Catalog Extensible Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-extensible-structure/)
+- [Tmf620 Product Catalog External Identifier Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-external-identifier-structure/)
+- [Tmf620 Product Catalog Float Array Characteristic Value Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-float-array-characteristic-value-specification-structure/)
+- …and 329 more published on APIs.io
+
+#### JSON-LD (6)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tm Forum Tmf620 Product Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf620-product-context/)
+- [Tm Forum Tmf621 Trouble Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf621-trouble-context/)
+- [Tm Forum Tmf622 Product Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf622-product-context/)
+- [Tm Forum Tmf629 Customer Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf629-customer-context/)
+- [Tm Forum Tmf632 Party Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf632-party-context/)
+- [Tm Forum Tmf637 Product Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf637-product-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Tm Forum Vocabulary](https://apis.io/vocabularies/tm-forum/tm-forum-vocabulary/)
+
+#### Examples (97)
+
+Example requests and responses.
+
+- [Tmf620 Product Catalog Addressable Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-addressable-example/)
+- [Tmf620 Product Catalog Allowed Product Action Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-allowed-product-action-example/)
+- [Tmf620 Product Catalog Attachment Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-attachment-example/)
+- [Tmf620 Product Catalog Boolean Array Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-boolean-array-characteristic-value-specification-example/)
+- [Tmf620 Product Catalog Boolean Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-boolean-characteristic-value-specification-example/)
+- [Tmf620 Product Catalog Bundled Group Product Offering Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-bundled-group-product-offering-example/)
+- [Tmf620 Product Catalog Bundled Group Product Offering Option Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-bundled-group-product-offering-option-example/)
+- [Tmf620 Product Catalog Bundled Product Offering Option Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-bundled-product-offering-option-example/)
+- [Tmf620 Product Catalog Bundled Product Offering Price Relationship Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-bundled-product-offering-price-relationship-example/)
+- [Tmf620 Product Catalog Bundled Product Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-bundled-product-specification-example/)
+- [Tmf620 Product Catalog Catalog Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-catalog-example/)
+- [Tmf620 Product Catalog Category Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-category-example/)
+- [Tmf620 Product Catalog Characteristic Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-characteristic-example/)
+- [Tmf620 Product Catalog Characteristic Relationship Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-characteristic-relationship-example/)
+- [Tmf620 Product Catalog Characteristic Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-characteristic-specification-example/)
+- [Tmf620 Product Catalog Characteristic Specification Relationship Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-characteristic-specification-relationship-example/)
+- [Tmf620 Product Catalog Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-characteristic-value-specification-example/)
+- [Tmf620 Product Catalog Duration Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-duration-example/)
+- [Tmf620 Product Catalog Export Job Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-export-job-example/)
+- [Tmf620 Product Catalog Extensible Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-extensible-example/)
+- [Tmf620 Product Catalog External Identifier Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-external-identifier-example/)
+- [Tmf620 Product Catalog Float Array Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-float-array-characteristic-value-specification-example/)
+- [Tmf620 Product Catalog Float Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-float-characteristic-value-specification-example/)
+- [Tmf620 Product Catalog Import Job Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-import-job-example/)
+- [Tmf620 Product Catalog Integer Array Characteristic Value Specification Example](https://apis.io/examples/tm-forum/tmf620-product-catalog-integer-array-characteristic-value-specification-example/)
+- …and 72 more published on APIs.io
+
+#### Collections (44)
+
+Postman and Open Collection request collections.
+
+- [Product Catalog Management agreement API](https://apis.io/collections/tm-forum/open-tm-forum-agreement-api/)
+- [Product Catalog Management agreement agreementSpecification API](https://apis.io/collections/tm-forum/open-tm-forum-agreementspecification-api/)
+- [Product Catalog Management agreement billFormat API](https://apis.io/collections/tm-forum/open-tm-forum-billformat-api/)
+- [Product Catalog Management agreement billingAccount API](https://apis.io/collections/tm-forum/open-tm-forum-billingaccount-api/)
+- [Product Catalog Management agreement billingCycleSpecification API](https://apis.io/collections/tm-forum/open-tm-forum-billingcyclespecification-api/)
+- [Product Catalog Management agreement billPresentationMedia API](https://apis.io/collections/tm-forum/open-tm-forum-billpresentationmedia-api/)
+- [Product Catalog Management agreement cancelProductOrder API](https://apis.io/collections/tm-forum/open-tm-forum-cancelproductorder-api/)
+- [Product Catalog Management agreement cancelServiceOrder API](https://apis.io/collections/tm-forum/open-tm-forum-cancelserviceorder-api/)
+- [Product Catalog Management agreement category API](https://apis.io/collections/tm-forum/open-tm-forum-category-api/)
+- [Product Catalog Management agreement customer API](https://apis.io/collections/tm-forum/open-tm-forum-customer-api/)
+- [Product Catalog Management agreement events subscription API](https://apis.io/collections/tm-forum/open-tm-forum-events-subscription-api/)
+- [Product Catalog Management agreement exportJob API](https://apis.io/collections/tm-forum/open-tm-forum-exportjob-api/)
+- [Product Catalog Management agreement financialAccount API](https://apis.io/collections/tm-forum/open-tm-forum-financialaccount-api/)
+- [Product Catalog Management agreement importJob API](https://apis.io/collections/tm-forum/open-tm-forum-importjob-api/)
+- [Product Catalog Management agreement individual API](https://apis.io/collections/tm-forum/open-tm-forum-individual-api/)
+- [Product Catalog Management agreement notification listener API](https://apis.io/collections/tm-forum/open-tm-forum-notification-listener-api/)
+- [Product Catalog Management agreement notification listeners (client side) API](https://apis.io/collections/tm-forum/open-tm-forum-notification-listeners-client-side-api/)
+- [Product Catalog Management agreement organization API](https://apis.io/collections/tm-forum/open-tm-forum-organization-api/)
+- [Product Catalog Management agreement partyAccount API](https://apis.io/collections/tm-forum/open-tm-forum-partyaccount-api/)
+- [Catalog Management agreement product API](https://apis.io/collections/tm-forum/open-tm-forum-product-api/)
+- [Product Catalog Management agreement productCatalog API](https://apis.io/collections/tm-forum/open-tm-forum-productcatalog-api/)
+- [Product Catalog Management agreement productOffering API](https://apis.io/collections/tm-forum/open-tm-forum-productoffering-api/)
+- [Product Catalog Management agreement productOfferingPrice API](https://apis.io/collections/tm-forum/open-tm-forum-productofferingprice-api/)
+- [Product Catalog Management agreement productOrder API](https://apis.io/collections/tm-forum/open-tm-forum-productorder-api/)
+- [Product Catalog Management agreement productSpecification API](https://apis.io/collections/tm-forum/open-tm-forum-productspecification-api/)
+- …and 19 more published on APIs.io
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [TM Forum — jsonschema rules](https://apis.io/rules/tm-forum/tm-forum-jsonschema-spectral-rules/)
+- [TM Forum API Rules](https://apis.io/rules/tm-forum/tm-forum-spectral-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tm Forum Domain Security](https://apis.io/security/tm-forum/tm-forum-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Tm Forum Plans Pricing](https://apis.io/plans/tm-forum/tm-forum-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Tm Forum Rate Limits](https://apis.io/rate-limits/tm-forum/tm-forum-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Tm Forum Finops](https://apis.io/finops/tm-forum/tm-forum-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-## Scope
-
-- **Position:** Consuming
-- **Access:** 3rd-Party
-
-## Tags
-
-- Telco
-- Telecommunications
-- BSS
-- OSS
-- Open APIs
-- Standards
-
-## Timestamps
-
-- **Created:** 2024-11-27
-- **Modified:** 2026-05-19
-
-## APIs
-
-### TMF620 Product Catalog Management
-
-The Product Catalog Management API provides a consistent set of mechanisms to manage product offerings, product specifications, and product catalog entries across telecom BSS systems. Covers catalog creation, product offering management, pricing, and lifecycle management.
-
-- **Human URL:** [https://www.tmforum.org/resources/specification/tmf620-product-catalog-management-api-rest-specification-r17-5-0/](https://www.tmforum.org/resources/specification/tmf620-product-catalog-management-api-rest-specification-r17-5-0/)
-
-#### Tags
-
-- Product Catalog
-- BSS
-
-#### Properties
-
-- [Documentation](https://www.tmforum.org/resources/specification/tmf620-product-catalog-management-api-rest-specification-r17-5-0/)
-- [OpenAPI](openapi/tm-forum-tmf620-product-catalog-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF621 Trouble Ticket Management
-
-The Trouble Ticket API provides standardized access to telecom trouble ticket management functions including incident creation, tracking, routing, and resolution across network and customer-facing support systems.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF621_TroubleTicket](https://github.com/tmforum-apis/TMF621_TroubleTicket)
-
-#### Tags
-
-- Trouble Ticket
-- OSS
-- Incident Management
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF621_TroubleTicket)
-- [OpenAPI](openapi/tm-forum-tmf621-trouble-ticket-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF622 Product Order Management
-
-The Product Ordering Management API provides a standardized interface for managing product orders across telecom BSS systems, covering order creation, tracking, amendment, and cancellation for telecommunications products and services.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF622_ProductOrder](https://github.com/tmforum-apis/TMF622_ProductOrder)
-
-#### Tags
-
-- Product Ordering
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF622_ProductOrder)
-- [OpenAPI](openapi/tm-forum-tmf622-product-ordering-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF629 Customer Management
-
-The Customer Management API provides a consistent interface for managing customer accounts, customer hierarchy, and customer engagement across telecom BSS systems, supporting B2C and B2B customer lifecycle operations.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF629_CustomerManagement](https://github.com/tmforum-apis/TMF629_CustomerManagement)
-
-#### Tags
-
-- Customer Management
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF629_CustomerManagement)
-- [OpenAPI](openapi/tm-forum-tmf629-customer-management-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF632 Party Management
-
-The Party Management API provides a standardized way to manage parties (organizations and individuals) across telecom systems, supporting customer, partner, supplier, and employee management in a unified party data model aligned to the TM Forum SID.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF632_PartyManagement](https://github.com/tmforum-apis/TMF632_PartyManagement)
-
-#### Tags
-
-- Party Management
-- BSS
-- Master Data
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF632_PartyManagement)
-- [OpenAPI](openapi/tm-forum-tmf632-party-management-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF633 Service Catalog Management
-
-The Service Catalog API manages service specifications and service catalog entries, enabling telecom operators to expose and manage network and digital service offerings through standardized catalog APIs.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF633_ServiceCatalog](https://github.com/tmforum-apis/TMF633_ServiceCatalog)
-
-#### Tags
-
-- Service Catalog
-- OSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF633_ServiceCatalog)
-- [OpenAPI](openapi/tm-forum-tmf633-service-catalog-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf633-service-catalog.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf633-service-catalog.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### TMF634 Resource Catalog Management
-
-The Resource Catalog API manages resource specifications and resource catalog entries, providing a standardized interface for network and IT infrastructure resource discovery, specification, and lifecycle management.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF634_ResourceCatalog](https://github.com/tmforum-apis/TMF634_ResourceCatalog)
-
-#### Tags
-
-- Resource Catalog
-- OSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF634_ResourceCatalog)
-- [OpenAPI](openapi/tm-forum-tmf634-resource-catalog-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf634-resource-catalog.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf634-resource-catalog.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### TMF637 Product Inventory Management
-
-The Product Inventory API provides standardized access to product instances subscribed by customers, enabling product lifecycle management operations including provisioning, suspension, termination, and status queries.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF637_ProductInventory](https://github.com/tmforum-apis/TMF637_ProductInventory)
-
-#### Tags
-
-- Product Inventory
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF637_ProductInventory)
-- [OpenAPI](openapi/tm-forum-tmf637-product-inventory-openapi.yaml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-
-### TMF641 Service Order Management
-
-The Service Ordering API manages service orders for provisioning and activating telecom services, orchestrating the end-to-end service delivery workflow from order intake to service activation.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF641_ServiceOrder](https://github.com/tmforum-apis/TMF641_ServiceOrder)
-
-#### Tags
-
-- Service Ordering
-- OSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF641_ServiceOrder)
-- [OpenAPI](openapi/tm-forum-tmf641-service-ordering-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf641-service-ordering.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf641-service-ordering.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### TMF648 Quote Management
-
-The Quote Management API handles the lifecycle of commercial quotes for telecommunications products and services, supporting quote creation, pricing, approval workflow, and conversion to orders.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF648_QuoteManagement](https://github.com/tmforum-apis/TMF648_QuoteManagement)
-
-#### Tags
-
-- Quote Management
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF648_QuoteManagement)
-- [OpenAPI](openapi/tm-forum-tmf648-quote-management-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf648-quote-management.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf648-quote-management.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### TMF651 Agreement Management
-
-The Agreement Management API manages commercial agreements between parties in the telecom ecosystem, supporting SLA contracts, partner agreements, and customer agreements across BSS and partner management systems.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF651_AgreementManagement](https://github.com/tmforum-apis/TMF651_AgreementManagement)
-
-#### Tags
-
-- Agreement Management
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF651_AgreementManagement)
-- [OpenAPI](openapi/tm-forum-tmf651-agreement-management-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf651-agreement-management.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf651-agreement-management.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### TMF666 Account Management
-
-The Account Management API provides standardized management of financial and billing accounts, supporting account creation, balance management, credit limit operations, and financial transaction history queries.
-
-- **Human URL:** [https://github.com/tmforum-apis/TMF666_AccountManagement](https://github.com/tmforum-apis/TMF666_AccountManagement)
-
-#### Tags
-
-- Account Management
-- Billing
-- BSS
-
-#### Properties
-
-- [Documentation](https://github.com/tmforum-apis/TMF666_AccountManagement)
-- [OpenAPI](openapi/tm-forum-tmf666-account-management-openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/tm-forum-tmf666-account-management.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/tm-forum-tmf666-account-management.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/tm-forum)
 - [Website](https://www.tmforum.org/)
 - [Documentation](https://www.tmforum.org/oda/open-apis/)
-- [Portal](https://www.tmforum.org/open-digital-architecture/open-apis)
-- [GitHub Organization](https://github.com/tmforum-apis)
-- [GitHub Organization](https://github.com/tmforum-oda)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Spectral Rules](rules/tm-forum-spectral-rules.yml)
-- [Vocabulary](vocabulary/tm-forum-vocabulary.yaml)
+- [Blog](https://inform.tmforum.org/)
+- [GitHub](https://github.com/tmforum-apis)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 29.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 51.5 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 5.3 |
+
+**Agent readiness 22.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 9.2** — Telecommunications
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tm-forum/](https://apis.io/providers/tm-forum/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TM Forum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tm-forum/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
