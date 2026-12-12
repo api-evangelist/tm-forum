@@ -83,10 +83,7 @@ Everything profiled for TM Forum is published on APIs.io rather than in this rep
 - [TM Forum Cancel Service Order API](https://apis.io/apis/tm-forum/tm-forum-cancelserviceorder-api/) — The cancelServiceOrder API from TM Forum — 2 operation(s) for cancelserviceorder.
 - [TM Forum Category API](https://apis.io/apis/tm-forum/tm-forum-category-api/) — Operations for Category Resource
 - [TM Forum Customer API](https://apis.io/apis/tm-forum/tm-forum-customer-api/) — Operations for Customer Resource
-- [TM Forum events subscription API](https://apis.io/apis/tm-forum/tm-forum-events-subscription-api/) — Endpoints to register and terminate an Event Listener
 - [TM Forum Individual API](https://apis.io/apis/tm-forum/tm-forum-individual-api/) — Operations for Individual Resource
-- [TM Forum notification listener API](https://apis.io/apis/tm-forum/tm-forum-notification-listener-api/) — Notifications for Resource Lifecycle and event notifications
-- [TM Forum notification listeners (client side) API](https://apis.io/apis/tm-forum/tm-forum-notification-listeners-client-side-api/) — The notification listeners (client side) API from TM Forum — 62 operation(s) for notification listeners (client side).
 - [TM Forum Organization API](https://apis.io/apis/tm-forum/tm-forum-organization-api/) — Operations for Organization Resource
 - [TM Forum Party Account API](https://apis.io/apis/tm-forum/tm-forum-partyaccount-api/) — The partyAccount API from TM Forum — 2 operation(s) for partyaccount.
 - [TM Forum Product API](https://apis.io/apis/tm-forum/tm-forum-product-api/) — Operations for Product Resource
@@ -101,16 +98,19 @@ Everything profiled for TM Forum is published on APIs.io rather than in this rep
 - [TM Forum Service Candidate API](https://apis.io/apis/tm-forum/tm-forum-servicecandidate-api/) — The serviceCandidate API from TM Forum — 2 operation(s) for servicecandidate.
 - [TM Forum Settlement Account API](https://apis.io/apis/tm-forum/tm-forum-settlementaccount-api/) — The settlementAccount API from TM Forum — 2 operation(s) for settlementaccount.
 - [TM Forum Trouble Ticket Specification API](https://apis.io/apis/tm-forum/tm-forum-troubleticketspecification-api/) — Operations for TroubleTicketSpecification Resource
-- [TM Forum Billing Account API](https://apis.io/apis/tm-forum/tm-forum-billing-account-api/) — The Billing Account API from TM Forum — 2 operation(s) for billing account.
+- [TM Forum Billing Account API](https://apis.io/apis/tm-forum/tm-forum-billing-account-api/) — The Billing Account API from TM Forum, for billing account.
+- [TM Forum events subscription API](https://apis.io/apis/tm-forum/tm-forum-events-subscription-api/) — Endpoints to register and terminate an Event Listener
 - [TM Forum Export Job API](https://apis.io/apis/tm-forum/tm-forum-export-job-api/) — Operations for ExportJob Resource
-- [TM Forum Financial Account API](https://apis.io/apis/tm-forum/tm-forum-financial-account-api/) — The Financial Account API from TM Forum — 2 operation(s) for financial account.
+- [TM Forum Financial Account API](https://apis.io/apis/tm-forum/tm-forum-financial-account-api/) — The Financial Account API from TM Forum, for financial account.
 - [TM Forum Import Job API](https://apis.io/apis/tm-forum/tm-forum-import-job-api/) — Operations for ImportJob Resource
+- [TM Forum notification listener API](https://apis.io/apis/tm-forum/tm-forum-notification-listener-api/) — Notifications for Resource Lifecycle and event notifications
+- [TM Forum notification listeners (client side) API](https://apis.io/apis/tm-forum/tm-forum-notification-listeners-client-side-api/) — The notification listeners (client side) API from TM Forum, for notification listeners (client side).
 - [TM Forum Product Catalog API](https://apis.io/apis/tm-forum/tm-forum-product-catalog-api/) — Operations for ProductCatalog Resource
 - [TM Forum Product Specification API](https://apis.io/apis/tm-forum/tm-forum-product-specification-api/) — Operations for ProductSpecification Resource
-- [TM Forum Service Catalog API](https://apis.io/apis/tm-forum/tm-forum-service-catalog-api/) — The Service Catalog API from TM Forum — 2 operation(s) for service catalog.
-- [TM Forum Service Category API](https://apis.io/apis/tm-forum/tm-forum-service-category-api/) — The Service Category API from TM Forum — 2 operation(s) for service category.
-- [TM Forum Service Order API](https://apis.io/apis/tm-forum/tm-forum-service-order-api/) — The Service Order API from TM Forum — 2 operation(s) for service order.
-- [TM Forum Service Specification API](https://apis.io/apis/tm-forum/tm-forum-service-specification-api/) — The Service Specification API from TM Forum — 2 operation(s) for service specification.
+- [TM Forum Service Catalog API](https://apis.io/apis/tm-forum/tm-forum-service-catalog-api/) — The Service Catalog API from TM Forum, for service catalog.
+- [TM Forum Service Category API](https://apis.io/apis/tm-forum/tm-forum-service-category-api/) — The Service Category API from TM Forum, for service category.
+- [TM Forum Service Order API](https://apis.io/apis/tm-forum/tm-forum-service-order-api/) — The Service Order API from TM Forum, for service order.
+- [TM Forum Service Specification API](https://apis.io/apis/tm-forum/tm-forum-service-specification-api/) — The Service Specification API from TM Forum, for service specification.
 - [TM Forum Trouble Ticket API](https://apis.io/apis/tm-forum/tm-forum-trouble-ticket-api/) — Operations for TroubleTicket Resource
 
 ### Published properties
@@ -121,9 +121,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Tm Forum Agentic Access](https://apis.io/agentic-access/tm-forum/tm-forum-agentic-access/)
+- [TM Forum Agentic Access](https://apis.io/agentic-access/tm-forum/tm-forum-agentic-access/)
 
-#### JSON Schema (1037)
+#### JSON Schema (1100)
 
 The data models the API reads and writes.
 
@@ -133,6 +133,18 @@ The data models the API reads and writes.
 - [Addressable](https://apis.io/schemas/tm-forum/tm-forum-addressable/)
 - [Addressable_FVO](https://apis.io/schemas/tm-forum/tm-forum-addressable-fvo/)
 - [Addressable_MVO](https://apis.io/schemas/tm-forum/tm-forum-addressable-mvo/)
+- [Agreement](https://apis.io/schemas/tm-forum/tm-forum-agreement/)
+- [Agreement_Create](https://apis.io/schemas/tm-forum/tm-forum-agreement-create/)
+- [AgreementCreateEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-create-event/)
+- [AgreementDeleteEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-delete-event/)
+- [AgreementSpecification](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification/)
+- [AgreementSpecification_Create](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification-create/)
+- [AgreementSpecificationCreateEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification-create-event/)
+- [AgreementSpecificationDeleteEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification-delete-event/)
+- [AgreementSpecificationStateChangeEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification-state-change-event/)
+- [AgreementSpecification_Update](https://apis.io/schemas/tm-forum/tm-forum-agreement-specification-update/)
+- [AgreementStateChangeEvent](https://apis.io/schemas/tm-forum/tm-forum-agreement-state-change-event/)
+- [Agreement_Update](https://apis.io/schemas/tm-forum/tm-forum-agreement-update/)
 - [AgreementItemRef](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref/)
 - [AgreementItemRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref-fvo/)
 - [AgreementItemRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-agreementitemref-mvo/)
@@ -140,25 +152,13 @@ The data models the API reads and writes.
 - [AgreementRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-fvo/)
 - [AgreementRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-mvo/)
 - [AllowedProductAction](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction/)
-- [AllowedProductAction_FVO](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction-fvo/)
-- [AllowedProductAction_MVO](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction-mvo/)
-- [AppointmentRef](https://apis.io/schemas/tm-forum/tm-forum-appointmentref/)
-- [AppointmentRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-appointmentref-fvo/)
-- [AppointmentRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-appointmentref-mvo/)
-- [Attachment](https://apis.io/schemas/tm-forum/tm-forum-attachment/)
-- [Attachment_FVO](https://apis.io/schemas/tm-forum/tm-forum-attachment-fvo/)
-- [Attachment_MVO](https://apis.io/schemas/tm-forum/tm-forum-attachment-mvo/)
-- [AttachmentRef](https://apis.io/schemas/tm-forum/tm-forum-attachmentref/)
-- [AttachmentRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-attachmentref-fvo/)
-- [AttachmentRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-attachmentref-mvo/)
-- [AttachmentRefOrValue](https://apis.io/schemas/tm-forum/tm-forum-attachmentreforvalue/)
-- …and 1012 more published on APIs.io
+- …and 1075 more published on APIs.io
 
 #### JSON Structure (354)
 
 Data models expressed in JSON Structure.
 
-- [Tm Forum Structure](https://apis.io/json-structure/tm-forum/tm-forum-structure/)
+- [TM Forum Structure](https://apis.io/json-structure/tm-forum/tm-forum-structure/)
 - [Tmf620 Product Catalog Addressable Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-addressable-structure/)
 - [Tmf620 Product Catalog Allowed Product Action Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-allowed-product-action-structure/)
 - [Tmf620 Product Catalog Attachment Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-attachment-structure/)
@@ -185,10 +185,11 @@ Data models expressed in JSON Structure.
 - [Tmf620 Product Catalog Float Array Characteristic Value Specification Structure](https://apis.io/json-structure/tm-forum/tmf620-product-catalog-float-array-characteristic-value-specification-structure/)
 - …and 329 more published on APIs.io
 
-#### JSON-LD (6)
+#### JSON-LD (7)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Tm Forum Context](https://apis.io/jsonld/tm-forum/tm-forum-context/)
 - [Tm Forum Tmf620 Product Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf620-product-context/)
 - [Tm Forum Tmf621 Trouble Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf621-trouble-context/)
 - [Tm Forum Tmf622 Product Context](https://apis.io/jsonld/tm-forum/tm-forum-tmf622-product-context/)
@@ -264,36 +265,37 @@ Postman and Open Collection request collections.
 - [Product Catalog Management agreement productSpecification API](https://apis.io/collections/tm-forum/open-tm-forum-productspecification-api/)
 - …and 19 more published on APIs.io
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [TM Forum — jsonschema rules](https://apis.io/rules/tm-forum/tm-forum-jsonschema-spectral-rules/)
+- [TM Forum API Rules](https://apis.io/rules/tm-forum/tm-forum-rules/)
 - [TM Forum API Rules](https://apis.io/rules/tm-forum/tm-forum-spectral-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tm Forum Domain Security](https://apis.io/security/tm-forum/tm-forum-domain-security/)
+- [TM Forum Domain Security](https://apis.io/security/tm-forum/tm-forum-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tm Forum Plans Pricing](https://apis.io/plans/tm-forum/tm-forum-plans-pricing/)
+- [TM Forum Plans Pricing](https://apis.io/plans/tm-forum/tm-forum-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Tm Forum Rate Limits](https://apis.io/rate-limits/tm-forum/tm-forum-rate-limits/)
+- [TM Forum Rate Limits](https://apis.io/rate-limits/tm-forum/tm-forum-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Tm Forum Finops](https://apis.io/finops/tm-forum/tm-forum-finops/)
+- [TM Forum Finops](https://apis.io/finops/tm-forum/tm-forum-finops/)
 
 ## Where to find this API
 
@@ -306,18 +308,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 51.5 |
+| Contract quality | 57.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 28.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -328,7 +330,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -340,8 +342,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.2** — Telecommunications
+**Regulatory alignment 4.2** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tm-forum/](https://apis.io/providers/tm-forum/).
 
