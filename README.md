@@ -123,7 +123,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TM Forum Agentic Access](https://apis.io/agentic-access/tm-forum/tm-forum-agentic-access/)
 
-#### JSON Schema (1100)
+#### JSON Schema (1102)
 
 The data models the API reads and writes.
 
@@ -152,7 +152,7 @@ The data models the API reads and writes.
 - [AgreementRef_FVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-fvo/)
 - [AgreementRef_MVO](https://apis.io/schemas/tm-forum/tm-forum-agreementref-mvo/)
 - [AllowedProductAction](https://apis.io/schemas/tm-forum/tm-forum-allowedproductaction/)
-- …and 1075 more published on APIs.io
+- …and 1077 more published on APIs.io
 
 #### JSON Structure (354)
 
